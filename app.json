@@ -1,17 +1,27 @@
 {
   "expo": {
-    "name": "soulful-rise",
+    "name": "Soulful Rise",
     "slug": "soulful-rise",
+    "scheme": "soulfulrise",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFCF5",
+    "splash": {
+      "backgroundColor": "#FFFCF5"
+    },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": false,
+      "bundleIdentifier": "com.whitneybuilds.soulfulrise",
+      "config": {
+        "usesNonExemptEncryption": false
+      }
     },
     "android": {
+      "package": "com.whitneybuilds.soulfulrise",
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#FFFCF5",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +30,16 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Soulful Rise listens when you tap the light, so you can say what's coming up for you.",
+          "speechRecognitionPermission": "Soulful Rise turns what you say into words so it can answer you."
+        }
+      ],
+      "expo-font"
+    ]
   }
 }

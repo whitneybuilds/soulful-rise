@@ -1,0 +1,8 @@
+# Soulful Rise server settings.
+# The app calls these functions without a user login, so JWT checks are off.
+# "ask" limits each phone per day; "studio" needs Rachel's studio code.
+[functions.ask]
+verify_jwt = false
+
+[functions.studio]
+verify_jwt = false
