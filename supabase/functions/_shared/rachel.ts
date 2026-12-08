@@ -111,7 +111,7 @@ export async function answer(text: string): Promise<Reply> {
           },
         },
       ],
-      tool_choice: { type: 'tool', name: 'reply' },
+      tool_choice: { type: 'auto' },
       messages: [{ role: 'user', content: text }],
     }),
   });
