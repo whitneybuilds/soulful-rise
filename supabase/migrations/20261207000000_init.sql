@@ -36,3 +36,4 @@ as $$
 $$;
 
 revoke all on function public.bump_usage(text) from public, anon, authenticated;
+grant execute on function public.bump_usage(text) to service_role;
