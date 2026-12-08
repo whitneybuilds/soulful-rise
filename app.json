@@ -19,7 +19,8 @@
       },
       "infoPlist": {
         "NSSpeechRecognitionUsageDescription": "Soulful Rise turns what you say into words so it can answer you.",
-        "NSMicrophoneUsageDescription": "Soulful Rise listens when you tap the light, so you can say what's coming up for you."
+        "NSMicrophoneUsageDescription": "Soulful Rise listens when you tap the light, so you can say what's coming up for you.",
+        "NSPhotoLibraryUsageDescription": "Soulful Rise doesn't use your photos. This is only asked if you choose to share an image with the app."
       }
     },
     "android": {
