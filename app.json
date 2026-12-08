@@ -16,6 +16,10 @@
       "bundleIdentifier": "com.whitneybuilds.soulfulrise",
       "config": {
         "usesNonExemptEncryption": false
+      },
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "Soulful Rise turns what you say into words so it can answer you.",
+        "NSMicrophoneUsageDescription": "Soulful Rise listens when you tap the light, so you can say what's coming up for you."
       }
     },
     "android": {
@@ -26,7 +30,10 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -40,6 +47,12 @@
         }
       ],
       "expo-font"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "c59b0bca-50e5-44bc-a74e-ca5c747c6331"
+      }
+    },
+    "owner": "whitneybuilds"
   }
 }
